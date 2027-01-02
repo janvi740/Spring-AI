@@ -79,4 +79,8 @@ mvnw.cmd spring-boot:run
 ./mvnw spring-boot:run
 ```
 
-The application runs at `http://localhost:
+The application runs on http://localhost:8080.
+
+Learning Outcomes
+
+Explored Spring AI integration, prompt engineering, ChatClient configuration, LLM response metadata, reactive streaming, provider selection, and exception-based fallback mechanisms.
